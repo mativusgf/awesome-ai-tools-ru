@@ -464,6 +464,12 @@ MCP-сервер для реверс-инжиниринга приложений
 
 [Официальный сайт](https://github.com/remotion-dev/remotion) · [Подробный разбор](https://fulcrumlabs.ru/blog/remotion-video-s-nulya-i-montazh-cherez-ii-agenta-obzor-i-prakticheskiy-gayd/)
 
+### Orkas
+
+Встроенный VideoStudio собирает ролик из исходных материалов, добавляет субтитры и экспортирует MP4. Сохранённый проект удобен для следующих правок: можно заменить кадры, изменить порядок сцен или исправить текст.
+
+[Официальный сайт](https://orkas.ai/use/make-videos/?lang=ru&source=gh_fulcrum_video)
+
 ### Runway
 
 Генерация и редактирование видео нейросетью. Text-to-video, image-to-video и инструменты монтажа; один из самых известных видеогенераторов.

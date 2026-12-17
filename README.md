@@ -284,6 +284,12 @@ Low-code конструктор LLM-цепочек и агентов. Визуа
 
 [Официальный сайт](https://modelcontextprotocol.io)
 
+### Agent Team MCP
+
+Локальный MCP-сервер и CLI собирают инструкции и роли для ревью кода, разбора ошибок и подготовки релиза в Claude Code, Codex и Gemini CLI.
+
+[Официальный сайт](https://github.com/zorizavod/agent-team-mcp)
+
 ### Playwright MCP
 
 MCP-сервер для управления браузером через Playwright. Открывает страницы, кликает, заполняет формы и читает DOM; полезен для браузерных агентов и тестов.

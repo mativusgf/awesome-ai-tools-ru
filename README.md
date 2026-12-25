@@ -430,6 +430,13 @@ MCP-сервер для реверс-инжиниринга приложений
 
 [Официальный сайт](https://ya.ru/ai/yandexgpt) · [Подробный разбор](https://fulcrumlabs.ru/blog/rossijskie-nejroseti-gigachat-i-yandexgpt-polnyj-obzor-vozmozhnostej-v-2025-godu/)
 
+### 9RouterX
+
+Локальный self-hosted LLM-шлюз и оптимизатор токенов на Go в одном бинарнике (`127.0.0.1:20128`) для Claude Code, Cursor, Cline и Codex CLI: трансляция OpenAI/Anthropic/Gemini, автоматический failover, обратимое сжатие контекста и 248 бесплатных моделей.
+
+- Сайт: [9routerx.yanstd.dev](https://9routerx.yanstd.dev)
+- GitHub: [yanstd888/9routerx](https://github.com/yanstd888/9routerx)
+
 ## Обучение
 
 ### LLMs-from-scratch

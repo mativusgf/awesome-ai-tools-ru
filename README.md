@@ -332,6 +332,12 @@ MCP-сервер для реверс-инжиниринга приложений
 
 [Официальный сайт](https://github.com/D4Vinci/Scrapling) · [Подробный разбор](https://fulcrumlabs.ru/blog/scrapling-polnyy-obzor-i-prakticheskiy-gayd-po-adaptivnomu-veb-skreypingu-i-podgotovke-dannyh-dlya-llm/)
 
+### Linnex MCP
+
+Через MCP агент находит пункт договора в базе знаний компании и сверяет его с решением из памяти проекта в пределах прав пользователя.
+
+[Официальный сайт](https://linnex.io/documentation/mcp/)
+
 ### Mem0
 
 Слой долговременной памяти для AI-агентов. Извлекает факты из диалога, хранит их и подмешивает в контекст через гибридный поиск; есть Python-клиент и бенчмарки.
